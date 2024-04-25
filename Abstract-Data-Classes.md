@@ -43,7 +43,7 @@ Writing Abstract Classes:
 		
 		○ Accessor Methods: return the values of the fields
 		
-Example: Student Class
+Example, Student Class:
 	- Fields
 		○ Name
 		
