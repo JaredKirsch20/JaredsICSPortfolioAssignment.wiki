@@ -1,4 +1,5 @@
 Unified Modelling Language:
+
 	- Provides a structured way to diagram an object oriented program
 	
 	- Visualizes classes and their connections
@@ -9,17 +10,20 @@ Unified Modelling Language:
 		○ Not the only thing that needs to be planned
 	
 Class Diagram:
+
 	- Describes a class and shows:
 		○ Fields, Methods (not constructors. Mutators and Accessor methods can be omitted)
 		
 	- Attributes are listen by name, type, and parameters if needed (name : string) (grade : int) (courses[] : string)
 	
 Association:
+
 	- In the class diagram, associations are shown as lines between two class diagrams
 	
 	- These indicate a connection between the two classes  
 
 Composition:
+
 	- Composition connections indicates that a class makes up part of another class
 	
 	- Many classes can compose a given class
@@ -29,9 +33,11 @@ Composition:
 	- Example: (Schools have to have students)
 
 Aggregation:
+
 	- Aggregation is similar to composition, however the main difference is that the objects in an aggregation scenario can exist independently of one another
 
 Inheritance:
+
 	- Principle of Inheritance: Classes can be written to expand existing classes
 	
 	- Derived classes have all the fields/methods of the class they are extending
@@ -44,6 +50,7 @@ Inheritance:
 		○ Rabbit
 
 Generalization:
+
 	- In UML diagrams, inheritance is referred to as generalization
 	
 	- One class can inherit from another; the first one is a generalization of the second
@@ -55,6 +62,7 @@ Generalization:
 	- Indicated with an open arrow pointing to the general class
 	
 Creating UML Diagrams:
+
 	- On Paper/Whiteboard
 
 	- Specific UML Software
