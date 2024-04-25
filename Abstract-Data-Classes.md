@@ -1,4 +1,5 @@
 Data Abstraction:
+
 	- Hides specific code from the user
 	
 	- Only shows relevant information
@@ -6,6 +7,7 @@ Data Abstraction:
 	- Controls Access to data
 
 Access Control:
+
 	- Restricts access to fields/methods from outside the class
 	
 	- Controls what can be accessed from where
@@ -26,6 +28,7 @@ Access Control:
 	- Example #3: protected void aMethod () { //… }
 
 Abstract Data Classes:
+
 	- Define new data types
 	
 	- Contain fields, methods
@@ -33,6 +36,7 @@ Abstract Data Classes:
 	- Instantiated to provide for data, much like primitive types
 
 Writing Abstract Classes:
+
 	- What Data is Needed?
 	
 	- What level of access is needed?
