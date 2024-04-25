@@ -47,14 +47,18 @@ Writing Abstract Classes:
 		
 		○ Accessor Methods: return the values of the fields
 		
-Example Student Class:
+Example: Student Class:
+
 	- Fields:
+
 		○ Name
 		
 		○ Grade
 		
 		○ Courses
+
 	- Methods:
+
 		○ getName()
 		
 		○ getGrade()
@@ -66,6 +70,7 @@ Example Student Class:
 		○ setCourses()
 		
 	- Example in Code:
+
 	public class Student{
 		private String name; 
 		private int grade;
@@ -85,6 +90,7 @@ Example Student Class:
 		}
 
 Fields:
+
 	- Variables which hold the data in the class
 	
 	- Almost always private or protected
@@ -96,9 +102,11 @@ Fields:
 	- Referred to using “this” keyword
 
 Constructors:
+
 	- Methods which create an instance of a class
 
 	- Initializes fields with values
+
 		○ Passed to the constructor
 		
 		○ Initialized to a default value
@@ -106,6 +114,7 @@ Constructors:
 	- Can be overloaded to allow for instances to be created in different ways
 
 	- Example in Code:
+
 	Student (String n, int g, String[] c){
 		this.name = n;
 		this.grade = g;
@@ -113,6 +122,7 @@ Constructors:
 	}
 	
 Methods:
+
 	- Provide access and interaction
 	
 	- Encapsulation - allows for only programmer defined operations with fields/data
@@ -122,6 +132,7 @@ Methods:
 	- Interact with the data in a particular instance
 
 toString():
+
 	- Commonly included to facilitate the display of data in an object
 	
 	- Also to when writing the data to a text file
@@ -129,6 +140,7 @@ toString():
 	- Formats the fields into a specific string format, returns the string.
 	
 	- Example in Code:
+
 	public String toString(){
 		String s = this.name + “,” + this.grade + “,”;
 		for (String c : this.course){
@@ -138,6 +150,7 @@ toString():
 		return s.substring (0, s.length() -1);
 		
 Static Methods:
+
 	- Do not belong to an instance; belong to the class
 
 	- Can be used for general functions or tasks which need to be done outside of an instance
@@ -147,6 +160,7 @@ Static Methods:
 	- Can be called without an instance
 
 	- Example in Code:
+
 	public static double average (Student s){
 		double av = 0;
 		for(double g : s.getGrades()){
@@ -156,9 +170,11 @@ Static Methods:
 	}
 
 Object Data Structures:
+
 	- Objects can be used to implement data structures as well as types
 
 	- One example is the list:
+
 		○ Made up of nodes
 		
 		○ Each node holds the data and the location of the next node - linked list
@@ -166,6 +182,7 @@ Object Data Structures:
 		○ Can also have a node that holds previous and next node - double linked list
 		
 		○ Example in Code:
+
 		public class Node {
 			private int data;
 			private Node next;
@@ -173,18 +190,21 @@ Object Data Structures:
 		}
 		
 	- ArrayList: Single and double linked lists are sequential access, Arrays are random access. 
+
 		○ Indexed
 		
 		○ No Fixed size
 		
 		○ Example in Code:
+
 		import java.util.ArrayList;
 		public class MyClass{
 			ArrayList<int> nums;
 			nums = new ArrayList<int>();
 		}
 			
-	- ArrayList Functions
+	- ArrayList Functions:
+
 		○ Access: get(i)
 		
 		○ Add Data: add(data)
