@@ -50,7 +50,6 @@ Writing Abstract Classes:
 Example: Student Class:
 
 	- Fields:
-
 		○ Name
 		
 		○ Grade
@@ -58,7 +57,6 @@ Example: Student Class:
 		○ Courses
 
 	- Methods:
-
 		○ getName()
 		
 		○ getGrade()
@@ -106,7 +104,6 @@ Constructors:
 	- Methods which create an instance of a class
 
 	- Initializes fields with values
-
 		○ Passed to the constructor
 		
 		○ Initialized to a default value
@@ -174,7 +171,6 @@ Object Data Structures:
 	- Objects can be used to implement data structures as well as types
 
 	- One example is the list:
-
 		○ Made up of nodes
 		
 		○ Each node holds the data and the location of the next node - linked list
@@ -218,5 +214,6 @@ Object Data Structures:
 		○ Need to specify the type of array to be created: 
 		
 		○ Example in Code:
+
 		int[] a = new int[nums.size()];
 		a = nums.toArray(a);
