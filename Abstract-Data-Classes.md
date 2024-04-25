@@ -186,7 +186,6 @@ Object Data Structures:
 		}
 		
 	- ArrayList: Single and double linked lists are sequential access, Arrays are random access. 
-
 		○ Indexed
 		
 		○ No Fixed size
@@ -200,7 +199,6 @@ Object Data Structures:
 		}
 			
 	- ArrayList Functions:
-
 		○ Access: get(i)
 		
 		○ Add Data: add(data)
