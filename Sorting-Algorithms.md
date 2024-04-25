@@ -32,7 +32,7 @@ Sorting Algorithms:
 
 		○ Repeat for every element in list
 
-		○ Notes:
+	○ Notes:
 
 		○ O(n^2)
 
@@ -49,7 +49,7 @@ Sorting Algorithms:
 
 		○ Repeat
 
-		○ Notes:
+	○ Notes:
 
 		○ O(n^2) 
 
@@ -97,7 +97,7 @@ Sorting Algorithms:
 		
 		○ Repeatedly merge sublists to produce a new sorted sublist until you have 1: the sorted list
 
-                ○ Notes:
+         ○ Notes:
 
 		○ O(nlogn)
 		
@@ -114,7 +114,7 @@ Sorting Algorithms:
 
 		○ Repeat until properly sorted
 
-                ○ Notes:
+         ○ Notes:
 
 		○ O(n *n!)
 
