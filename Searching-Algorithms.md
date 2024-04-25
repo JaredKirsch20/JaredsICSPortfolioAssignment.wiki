@@ -1,6 +1,7 @@
 List = Any kind of List Method
 
 What’s Searching?
+
 	- Finding a specific value in an array or list
 		○ Called a ‘key’
 		
@@ -11,7 +12,8 @@ What’s Searching?
 		
 	- Assume that all values in the array are unique
 
-Linear Search
+Linear Search:
+
 	- Iterate through the list and check each element
 	
 	- If it matches the key, return the index
@@ -22,18 +24,24 @@ Linear Search
 	
 	- O(n)
 
-Finding Extremes
+Finding Extremes:
+
 	- If searching for an extreme (largest or smallest value), then the search can be simpler
 		○ Sort the list
 			§ 1st value is smallest
 			§ Last value is largest
+
 		○ O(1) (plus whatever the sort is)
 
-Binary Search
+Binary Search:
+
 	- Requires a sorted list
 		○ Check the middle value of list against the key
 			§ If key is smaller, take the upper half of the list
 			§ If key is larger, take the lower half of the list
+
 		○ Check the middle value of that list and repeat until the value is found (or not)
+
 		○ O(log n)
+
 		○ Can be recursive or iterative
