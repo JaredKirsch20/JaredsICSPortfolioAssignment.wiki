@@ -4,14 +4,14 @@ This is where I put my notes for the Portfolio assignment.
 
 There are 6 different notes that are in here:
 
-Abstract Data Classes
+1. Abstract Data Classes
 
-Searching Algorithms
+2. Searching Algorithms
+ 
+3. Software Testing
 
-Software Testing
+4. Sorting Algorithms
 
-Sorting Algorithms
+5. Subclasses and Inheritance
 
-Subclasses and Inheritance
-
-UML Diagrams
+6. UML Diagrams
