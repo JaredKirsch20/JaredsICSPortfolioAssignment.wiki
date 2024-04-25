@@ -86,7 +86,7 @@ Example: Student Class:
 		public void nextGrade(){ 
 		this grade++;
 		}
-
+         }
 Fields:
 
 	- Variables which hold the data in the class
