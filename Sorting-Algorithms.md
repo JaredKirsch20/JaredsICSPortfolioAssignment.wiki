@@ -32,8 +32,6 @@ Sorting Algorithms:
 
 		○ Repeat for every element in list
 
-	○ Notes:
-
 		○ O(n^2)
 
 		○ Not the worst but not very efficient.
@@ -49,8 +47,6 @@ Sorting Algorithms:
 
 		○ Repeat
 
-	○ Notes:
-
 		○ O(n^2) 
 
 		○ Faster than Bubble sort
@@ -63,8 +59,6 @@ Sorting Algorithms:
 		○ Find the smallest element and put it in the list
 
 		○ Repeat
-
-                ○ Notes:
 
 		○ O(n^2)
 
@@ -97,8 +91,6 @@ Sorting Algorithms:
 		
 		○ Repeatedly merge sublists to produce a new sorted sublist until you have 1: the sorted list
 
-         ○ Notes:
-
 		○ O(nlogn)
 		
 		○ Faster than all previous, but uses more memory.
@@ -113,8 +105,6 @@ Sorting Algorithms:
 		○ If not, randomizes again and checks
 
 		○ Repeat until properly sorted
-
-         ○ Notes:
 
 		○ O(n *n!)
 
