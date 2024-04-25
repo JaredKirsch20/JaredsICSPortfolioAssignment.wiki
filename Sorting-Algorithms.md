@@ -1,4 +1,5 @@
 Sorting Data:
+
 	- Data stored in arrays can often be in a random order
 	
 	- Desirable for it to be ordered
@@ -6,44 +7,67 @@ Sorting Data:
 	- Arrays must be sorted to achieve this
 
 Sorting Algorithms:
+
 	- Methods for sorting data
 	
 	- Different methods had different efficiencies
 	
 	- Indicated with “big O” notation 
 		○ O(n), O(n^2), O(nlogn)
+
 		○ N is the number of elements/operations in the algorithm
 
 	- Bubble Sort
 		○ Common for Smaller Numbers
 		
 		○ Steps:
+
 		○ Checks first and second element
+
 		○ If first is larger, swap
+
 		○ Then check second and third
+
 		○ If second is larger, swap
+
 		○ Repeat for every element in list
-		
+
+		○ Notes:
+
 		○ O(n^2)
+
 		○ Not the worst but not very efficient.
 		
 	- Insertion Sort:
 		○ Steps:
+
 		○ Split the list into 2 parts: sorted and unsorted
+
 		○ Select the first element in the unsorted list
+
 		○ Find where it belongs in the sorted list and place it there
+
 		○ Repeat
-		
+
+		○ Notes:
+
 		○ O(n^2) 
+
 		○ Faster than Bubble sort
 		
 	- Selection Sort:
 		○ Steps:
+
 		○ Split the list into sorted and unsorted
+
 		○ Find the smallest element and put it in the list
+
 		○ Repeat
 
+                ○ Notes:
+
 		○ O(n^2)
+
 		○ Faster than Bubble and Insertion
 		
 	- Recursive Functions:
@@ -73,16 +97,26 @@ Sorting Algorithms:
 		
 		○ Repeatedly merge sublists to produce a new sorted sublist until you have 1: the sorted list
 
+                ○ Notes:
+
 		○ O(nlogn)
 		
 		○ Faster than all previous, but uses more memory.
 	
 	- Bogo Sort (Mainly a Joke):
 		○ Instant list sort
+
 		○ Randomizes array
+
 		○ If its sorted: Yay!
+
 		○ If not, randomizes again and checks
+
 		○ Repeat until properly sorted
+
+                ○ Notes:
+
 		○ O(n *n!)
+
 		○ Probably the least efficient way to sort in every way possible.
 		
