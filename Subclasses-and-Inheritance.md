@@ -1,6 +1,7 @@
-TRANSLATABLE
+Subclasses and Inheritance is Translatable with other Coding Languages
 
 Polymorphism:
+
 	- Third Principle of Coding
 	
 	- “Many Forms”
@@ -14,6 +15,7 @@ Polymorphism:
 		○ Re-declare the method in the new class with new code
 
 Abstract Classes:
+
 	- NOT Abstract Data Classes!!!
 
 	- Classes that cannot be used to create instances directly - functions as a template
@@ -31,11 +33,13 @@ Abstract Classes:
 	}
 	
 Modular Design:
+
 	- Design by breaking a problem into smaller pieces: “Modules”
 	
 	- OOP Decomposition: Break the problem into smaller parts (objects) that deal with a part of the problem
 
 Unix Philosophy:
+
 	- Design philosophy for modular programs (Replace ‘program’ with ‘class’)
 		○ Make each class do one thing well. To do a new job, build a new rather than complicate old classes by adding new “features” .
 		
@@ -44,6 +48,7 @@ Unix Philosophy:
 		○ Design and build software, even OS, to be tried early, ideally within weeks. Don’t hesitate to throw away the clumsy parts and rebuild them.
 
 Subclasses:
+
 	- Inheritance is implemented by creating subclasses
 		○ Classes that ‘extend’ an existing class
 		
@@ -53,11 +58,13 @@ Subclasses:
 		       public class NewClass extends MyClass{} //subclass
 		
 Accessing the Inherited Class:
+
 	- Attributes from the super class can be accessed by using the ‘super’ keyword
 		○ Within a method
 		○ To access a field declared in the super class
 		
 Notes:
+
 	- All classes that are inherited can be stored in a variable type of the class they extend
 	
 	- If a class cannot be extended, the ‘final’ keyword can be used in place of the ‘public’ keyword in the class definition (also used to hold a value)
