@@ -45,3 +45,5 @@ Binary Search:
 		○ O(log n)
 
 		○ Can be recursive or iterative
+
+![image](https://github.com/JaredKirsch20/JaredsICSPortfolioAssignment/assets/159041808/ab0f3696-8293-4e77-9930-09e81b3d21e4)
