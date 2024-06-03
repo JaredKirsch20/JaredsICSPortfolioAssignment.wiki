@@ -215,3 +215,5 @@ Object Data Structures:
 
 		int[] a = new int[nums.size()];
 		a = nums.toArray(a);
+
+![image](https://github.com/JaredKirsch20/JaredsICSPortfolioAssignment/assets/159041808/308a4825-4d7c-4d73-8e22-baf831c69cfe)
