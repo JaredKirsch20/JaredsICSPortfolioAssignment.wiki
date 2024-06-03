@@ -110,3 +110,4 @@ Sorting Algorithms:
 
 		○ Probably the least efficient way to sort in every way possible.
 		
+![image](https://github.com/JaredKirsch20/JaredsICSPortfolioAssignment/assets/159041808/b0c2503f-f68e-4b87-9633-ad4e04150b94)
