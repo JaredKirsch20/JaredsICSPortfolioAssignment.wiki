@@ -64,3 +64,6 @@ Testing Notes:
 		○ Assert.assertEquals(sum (2.0, 3.0), 5.0, 0.01);
 		
 	- Void methods can be tested if they affect a variable/field in the program. Void methods which do not change any values cannot be tested automatically as they do not affect the program
+
+![image](https://github.com/JaredKirsch20/JaredsICSPortfolioAssignment/assets/159041808/1e0e81b1-3531-46c0-98bd-2f0c6bf0abca)
+
