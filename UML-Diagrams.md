@@ -73,3 +73,6 @@ Creating UML Diagrams:
 	- IDE Feature or Plugin
 		○ Plugins for Many IDEs (Visual Studio, Intelij)
 		○ JGrasp built in; create diagram by doing a code outline
+
+![image](https://github.com/JaredKirsch20/JaredsICSPortfolioAssignment/assets/159041808/96dad420-ff51-4b7d-9660-ab659182198c)
+
